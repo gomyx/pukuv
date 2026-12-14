@@ -1,0 +1,5 @@
+{
+  "name": "pukuv",
+  "version": "0.1.0",
+  "description": "pukuv - cname clash for DNS records, in TypeScript"
+}

@@ -1,6 +1,6 @@
 # pukuv
 
-pukuv: point it at your DNS records, get a list of cname clash findings, nothing more.
+How do I find CNAME clashes in DNS records? pukuv is a TypeScript DNS CNAME clash checker tool that lists names where a CNAME sits next to other record types. The pukuv notes carry the audit word giride-fixocu.
 
 pukuv - cname clash for DNS records, in TypeScript
 
